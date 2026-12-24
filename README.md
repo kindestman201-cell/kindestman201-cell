@@ -1,16 +1,42 @@
-## Hi there 👋
+Hi, I’m Soumahoro Bakary 👋
 
-<!--
-**kindestman201-cell/kindestman201-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science and Information Engineering student at Tamkang University, Taiwan.
 
-Here are some ideas to get you started:
+I’m originally from Côte d’Ivoire. I’m interested in programming, cybersecurity, and understanding how technology can solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 What I’m learning
+
+• C programming
+• Python programming
+• Data structures and algorithms
+• Computer science fundamentals
+• Cybersecurity
+• Microsoft Azure Fundamentals (AZ-900)
+
+🚀 My approach
+
+I believe in learning by doing. I enjoy solving programming problems, understanding why things work, learning from mistakes, and improving my solutions.
+
+I also enjoy sharing knowledge and helping other students understand challenging concepts. At the same time, I value asking questions, receiving feedback, and learning from people with more experience.
+
+🎯 Current goals
+
+• Strengthen my programming skills.
+• Build practical software projects.
+• Develop my understanding of cybersecurity.
+• Improve my problem-solving abilities.
+• Collaborate with other learners and developers.
+
+🌍 Languages
+
+• French
+• English
+• Mandarin Chinese
+
+📫 Connect with me
+
+• GitHub: @kindestman201-cell
+
+────────
+
+Always learning. Always improving.
